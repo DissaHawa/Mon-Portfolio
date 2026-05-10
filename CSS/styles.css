@@ -1,8 +1,48 @@
 *{
 margin:0;
 pading: 0;
+box-sizing:border-box;
+}
+
+li {
+list-style-type: style;none
+ }
+
+    border: 1px solid red;
+    a {
+text-decoration:none
 }
 
 body {
-    border: 1px solid red;
+ border: 1px solid red;
+ }
+
+header {
+    display: flex;
+    width: 100%;
+    border: 1px solid red
     }
+
+    header,header-logo {
+        display:flex
+        justy-content:center
+        align-item:center
+        width: 20%;
+        border: 1px solid red
+    }
+
+ header . header-logo img {
+    width: 70%;
+    height: 40%;
+    object-fit:contain ;
+border: 1px solid red 
+  }
+  header .header_navbar {
+    display: flex;
+    justify-content: center
+    align-items: center;
+    width: ;
+    border: 1px;
+
+
+        
